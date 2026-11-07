@@ -1,53 +1,55 @@
 # Hey, I'm Dev 👋
 
-🎓 MSc Artificial Intelligence & Robotics — University of Hertfordshire, UK  
-🤖 Passionate about Computer Vision, Robotics, and building real-world AI systems  
-🚁 Commercial Drone Operator | Exploring AI-powered inspection systems  
+**Backend and Full Stack Developer** building production web apps for real businesses, with an MSc in AI and Robotics.
+
+🎓 MSc Artificial Intelligence & Robotics, University of Hertfordshire, UK  
+🛒 Built and run [phoneandvapegalaxy.com](https://phoneandvapegalaxy.com), a live retail loyalty and catalogue platform  
+🚁 Commercial drone operator exploring AI powered inspection  
 📍 Welwyn Garden City, UK
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · C++ · JavaScript  
-**AI/ML:** TensorFlow · PyTorch · Scikit-learn · OpenCV  
-**Robotics:** ROS · Gazebo · MoveIt! · Arduino  
-**Tools:** Git · Docker · Linux · Jupyter · VS Code  
-**Databases:** MySQL · MongoDB  
-**Cloud:** AWS (basic) · Render · Firebase  
+**Backend:** Node.js · Express · REST APIs · authentication and role based access  
+**Frontend:** JavaScript (ES6+) · HTML · CSS · React · Progressive Web Apps  
+**Databases:** MongoDB Atlas · Firebase  
+**Integrations:** Stripe · Cloudinary · Claude API  
+**Deployment and Tools:** Render · Git · Linux  
+**AI and Robotics:** Python · OpenCV · YOLOv8 · ROS2 · Gazebo · C++
 
 ---
 
 ## 🚀 Projects
 
-### 🔍 Human Motion Tracking for Human-Robot Interaction
-Computer vision system using pose estimation to track human motion in real time — built for enhancing HRI (Human-Robot Interaction) as part of MSc research.  
-`Python` `OpenCV` `PyTorch` `ROS`
+### 🏪 Phone & Vape Galaxy Platform
+Full stack retail web app used by real customers: customer accounts, digital loyalty stamps, tiered loyalty levels, a live leaderboard, a product catalogue and a role based admin panel. Authentication written from scratch with scrypt password hashing, HMAC signed session cookies and rate limiting. Migrated from JSONBin to MongoDB Atlas.  
+`Node.js` `Express` `MongoDB Atlas` `Stripe` `Cloudinary` `Render`  
+🔗 [Live site](https://phoneandvapegalaxy.com) · source code available on request
 
-### 🏪 Vape & Mobile Galaxy — Loyalty Platform
-Full-stack loyalty card web app with QR code access, digital stamp tracker, and admin dashboard. Live and used by real customers.  
-`Node.js` `Express` `HTML/CSS` `Render`  
-🔗 [Live Demo](https://vapeandmobilegalaxy.onrender.com)
+### 🚁 HAWKEYE: Autonomous Drone Inspection System (MSc Dissertation)
+Autonomous inspection drone with YOLOv8 defect detection in ROS2 and Gazebo, plus a React and Node.js dashboard that turns detections into inspection views and reports.  
+`ROS2` `Gazebo` `YOLOv8` `React` `Node.js`
 
-### 🚁 Drone AI Roof Inspection *(In Progress)*
-AI system to detect cracks and damage in roof images captured via drone. Combines my commercial drone experience with computer vision.  
-`Python` `OpenCV` `PyTorch`
+### 🔍 RECON PRO: AI Web Vulnerability Scanner
+Crawls a site, checks headers and subdomains against OWASP principles, and uses the Claude API with streaming to write readable security reports.  
+`JavaScript` `Claude API`
+
+### 🏠 Drone AI Roof Inspection
+Computer vision notebook for spotting cracks and damage in drone roof imagery.  
+`Python` `OpenCV` · [Repo](https://github.com/DPxFALCON/Drone-AI-Roof-Inspection)
 
 ---
 
 ## 📊 GitHub Stats
 
 ![Dev's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DPxFALCON&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DPxFALCON&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📬 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devprashad%20Pillai-blue?style=flat&logo=linkedin)](https://linkedin.com/in/devprashad-pillai)
-[![GitHub](https://img.shields.io/badge/GitHub-DPxFALCON-black?style=flat&logo=github)](https://github.com/DPxFALCON)
-📧 devprashadpillai@gmail.com
+[![Email](https://img.shields.io/badge/Email-Devprashadpillai%40gmail.com-red?style=flat&logo=gmail)](mailto:Devprashadpillai@gmail.com)
 
----
-
-*Currently open to AI/Robotics internships in the UK 🇬🇧*
+*Open to backend, full stack and AI engineering roles in the UK* 🇬🇧
