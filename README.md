@@ -47,12 +47,6 @@ Computer vision notebook for spotting cracks and damage in drone roof imagery.
 
 ---
 
-## 📊 GitHub Stats
-
-![Dev's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DPxFALCON&show_icons=true&theme=tokyonight&hide_border=true)
-
----
-
 ## 📬 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devprashad%20Pillai-blue?style=flat&logo=linkedin)](https://linkedin.com/in/devprashad-pillai)
