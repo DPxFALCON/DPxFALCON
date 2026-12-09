@@ -11,16 +11,22 @@
 
 ## 🛠️ Tech Stack
 
+**AI and LLMs:** Ollama (local LLMs) · RAG with local embeddings · LLM tool calling and agents · Claude API (streaming) · Whisper speech to text · LLM benchmarking and evaluation (Hit@k, MRR)  
+**Computer Vision and Robotics:** Python · OpenCV · YOLOv8 · ROS2 · Gazebo · C++  
 **Backend:** Node.js · Express · REST APIs · authentication and role based access  
 **Frontend:** JavaScript (ES6+) · HTML · CSS · React · Progressive Web Apps  
 **Databases:** MongoDB Atlas · Firebase  
-**Integrations:** Stripe · Cloudinary · Claude API  
-**Deployment and Tools:** Render · Git · Linux  
-**AI and Robotics:** Python · OpenCV · YOLOv8 · ROS2 · Gazebo · C++
+**Integrations:** Stripe · Cloudinary  
+**Deployment and Tools:** Render · Git · Linux
 
 ---
 
 ## 🚀 Projects
+
+### 🧠 Local AI Lab: Offline LLM Assistant with RAG, Agents and Benchmarks
+Private AI assistant that runs open source LLMs fully offline on an 8 GB laptop GPU through Ollama. Answers questions over PDFs with page level citations, understands photos, takes voice input with in-browser Whisper and runs an agent mode with tool calling. Includes three measurement harnesses: GPU speed (tokens/sec, time to first token, VRAM), retrieval quality (Hit@1, Hit@4, MRR) and a 25 task agent tool use benchmark.  
+`Ollama` `RAG` `nomic-embed-text` `Tool calling` `Whisper` `JavaScript`  
+🔗 [Repo](https://github.com/DPxFALCON/Local-LLM-RAG-Benchmark)
 
 ### 🏪 Phone & Vape Galaxy Platform
 Full stack retail web app used by real customers: customer accounts, digital loyalty stamps, tiered loyalty levels, a live leaderboard, a product catalogue and a role based admin panel. Authentication written from scratch with scrypt password hashing, HMAC signed session cookies and rate limiting. Migrated from JSONBin to MongoDB Atlas.  
