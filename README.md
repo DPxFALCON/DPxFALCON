@@ -12,7 +12,7 @@
 ## 🛠️ Tech Stack
 
 **AI and LLMs:** Ollama (local LLMs) · RAG with local embeddings · LLM tool calling and agents · Claude API (streaming) · Whisper speech to text · LLM benchmarking and evaluation (Hit@k, MRR)  
-**Computer Vision and Robotics:** Python · OpenCV · YOLOv8 · ROS2 · Gazebo · C++  
+**Computer Vision and Robotics:** Python · OpenCV · YOLOv8 · PyTorch (CUDA)  
 **Backend:** Node.js · Express · REST APIs · authentication and role based access  
 **Frontend:** JavaScript (ES6+) · HTML · CSS · React · Progressive Web Apps  
 **Databases:** MongoDB Atlas · Firebase  
@@ -34,8 +34,8 @@ Full stack retail web app used by real customers: customer accounts, digital loy
 🔗 [Live site](https://phoneandvapegalaxy.com) · source code available on request
 
 ### 🚁 HAWKEYE: Autonomous Drone Inspection System (MSc Dissertation)
-Autonomous inspection drone with YOLOv8 defect detection in ROS2 and Gazebo, plus a React and Node.js dashboard that turns detections into inspection views and reports.  
-`ROS2` `Gazebo` `YOLOv8` `React` `Node.js`  
+Simulated inspection drone that plans its own coverage flight, detects cracks in concrete with YOLO or a classical vision baseline, georeferences and fuses each defect in metres, and writes an HTML inspection report. Measured how altitude and overlap trade detection quality against flight time (best trade-off at 6 m, F1 0.91).  
+`Python` `YOLOv8` `OpenCV` `PyTorch (CUDA)` `pytest`  
 🔗 Demo and code available on request
 
 ### 🔍 RECON PRO: AI Web Vulnerability Scanner
