@@ -1,6 +1,6 @@
 # Hey, I'm Dev 👋
 
-**Backend and Full Stack Developer** building production web apps for real businesses, with an MSc in AI and Robotics.
+**AI Engineer and Full Stack Developer** building local LLM systems, drone computer vision and production web apps used by real customers. MSc in AI and Robotics.
 
 🎓 MSc Artificial Intelligence & Robotics, University of Hertfordshire, UK  
 🛒 Built and run [phoneandvapegalaxy.com](https://phoneandvapegalaxy.com), a live retail loyalty and catalogue platform  
@@ -35,11 +35,13 @@ Full stack retail web app used by real customers: customer accounts, digital loy
 
 ### 🚁 HAWKEYE: Autonomous Drone Inspection System (MSc Dissertation)
 Autonomous inspection drone with YOLOv8 defect detection in ROS2 and Gazebo, plus a React and Node.js dashboard that turns detections into inspection views and reports.  
-`ROS2` `Gazebo` `YOLOv8` `React` `Node.js`
+`ROS2` `Gazebo` `YOLOv8` `React` `Node.js`  
+🔗 Demo and code available on request
 
 ### 🔍 RECON PRO: AI Web Vulnerability Scanner
 Crawls a site, checks headers and subdomains against OWASP principles, and uses the Claude API with streaming to write readable security reports.  
-`JavaScript` `Claude API`
+`JavaScript` `Claude API`  
+🔗 Code available on request
 
 ### 🏠 Drone AI Roof Inspection
 Computer vision notebook for spotting cracks and damage in drone roof imagery.  
@@ -50,6 +52,7 @@ Computer vision notebook for spotting cracks and damage in drone roof imagery.
 ## 📬 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devprashad%20Pillai-blue?style=flat&logo=linkedin)](https://linkedin.com/in/devprashad-pillai)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dpxfalcon.github.io-black?style=flat)](https://dpxfalcon.github.io)
 [![Email](https://img.shields.io/badge/Email-Devprashadpillai%40gmail.com-red?style=flat&logo=gmail)](mailto:Devprashadpillai@gmail.com)
 
-*Open to backend, full stack and AI engineering roles in the UK* 🇬🇧
+*Open to AI engineering, backend and full stack roles in the UK* 🇬🇧
