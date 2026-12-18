@@ -34,7 +34,7 @@ Full stack retail web app used by real customers: customer accounts, digital loy
 🔗 [Live site](https://phoneandvapegalaxy.com) · source code available on request
 
 ### 🚁 HAWKEYE: Autonomous Drone Inspection System (MSc Dissertation)
-Simulated inspection drone that plans its own coverage flight, detects cracks in concrete with YOLO or a classical vision baseline, georeferences and fuses each defect in metres, and writes an HTML inspection report. Measured how altitude and overlap trade detection quality against flight time (best trade-off at 6 m, F1 0.91).  
+Simulated inspection drone that plans its own coverage flight, detects cracks in concrete with YOLO or a classical vision baseline, georeferences and fuses each defect in metres, and writes an HTML inspection report. Measured how altitude and overlap trade detection quality against flight time: YOLO held F1 0.94 at 10 m in a 100 s mission, against 0.89 and 261 s for the best classical setup.  
 `Python` `YOLOv8` `OpenCV` `PyTorch (CUDA)` `pytest`  
 🔗 Demo and code available on request
 
